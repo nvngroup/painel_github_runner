@@ -111,3 +111,9 @@ dist
 
 # TernJS port file
 .tern-port
+
+# Editor
+.vscode/
+
+# O padrão "logs" acima ignora pastas de log, mas não a rota de API do painel
+!panel/src/app/api/runners/*/logs/
